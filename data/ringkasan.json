@@ -1,0 +1,166 @@
+{
+  "label": "EDUKASI · BELUM TERBUKTI — deskriptif, bukan sinyal/backtest",
+  "d1": {
+    "bar": 1554,
+    "first": "2021-12-31",
+    "last": "2026-12-29",
+    "close_first": 1829.058,
+    "close_last": 3540.777,
+    "return_total_%": 93.58,
+    "high_max": 5596.805,
+    "high_date": "2026-01-28",
+    "low_min": 1614.71,
+    "low_date": "2022-09-28",
+    "volatilitas_harian_%": 1.116,
+    "atr14_terakhir": 75.44,
+    "drawdown_terbesar_%": -35.81,
+    "dd_puncak": "2026-01-28",
+    "dd_lembah": "2026-11-20"
+  },
+  "h1_bar": 29544,
+  "per_tahun": [
+    {
+      "tahun": 2021,
+      "bar": 1,
+      "open": 1815.62,
+      "close": 1829.06,
+      "return_%": 0.74,
+      "high": 1830.25,
+      "low": 1814.6,
+      "atr_rata2": 15.65,
+      "range_harian_rata2": 15.65
+    },
+    {
+      "tahun": 2022,
+      "bar": 310,
+      "open": 1828.6,
+      "close": 1823.46,
+      "return_%": -0.28,
+      "high": 2070.36,
+      "low": 1614.71,
+      "atr_rata2": 22.28,
+      "range_harian_rata2": 22.33
+    },
+    {
+      "tahun": 2023,
+      "bar": 309,
+      "open": 1826.84,
+      "close": 2062.69,
+      "return_%": 12.91,
+      "high": 2145.14,
+      "low": 1804.59,
+      "atr_rata2": 20.82,
+      "range_harian_rata2": 20.86
+    },
+    {
+      "tahun": 2024,
+      "bar": 313,
+      "open": 2062.6,
+      "close": 2624.26,
+      "return_%": 27.23,
+      "high": 2790.01,
+      "low": 1984.09,
+      "atr_rata2": 28.51,
+      "range_harian_rata2": 28.53
+    },
+    {
+      "tahun": 2025,
+      "bar": 312,
+      "open": 2625.1,
+      "close": 4318.68,
+      "return_%": 64.51,
+      "high": 4549.72,
+      "low": 2614.36,
+      "atr_rata2": 51.7,
+      "range_harian_rata2": 53.33
+    },
+    {
+      "tahun": 2026,
+      "bar": 309,
+      "open": 4323.7,
+      "close": 3540.78,
+      "return_%": -18.11,
+      "high": 5596.81,
+      "low": 3426.41,
+      "atr_rata2": 103.89,
+      "range_harian_rata2": 102.63
+    }
+  ],
+  "kotak_zona": {
+    "total": 155,
+    "tersentuh": 120,
+    "bertahan": 42,
+    "tingkat_bertahan_%": 35.0,
+    "jebol": 73,
+    "netral": 5,
+    "belum_tersentuh": 35
+  },
+  "sesi_wib": {
+    "Asia 06.00-14.00": {
+      "bar": 10315,
+      "range_rata2_usd": 8.91,
+      "gerak_abs_rata2_usd": 4.45
+    },
+    "London 14.00-19.30": {
+      "bar": 7733,
+      "range_rata2_usd": 9.44,
+      "gerak_abs_rata2_usd": 4.55
+    },
+    "New York 19.30-24.00": {
+      "bar": 5155,
+      "range_rata2_usd": 13.85,
+      "gerak_abs_rata2_usd": 6.71
+    },
+    "Dini hari 00.00-06.00": {
+      "bar": 6341,
+      "range_rata2_usd": 7.97,
+      "gerak_abs_rata2_usd": 3.86
+    }
+  },
+  "fundamental_fred": [
+    {
+      "seri": "DGS10",
+      "label": "Yield Treasury AS 10 tahun (%)",
+      "awal": "2021-12-31 = 1.52",
+      "akhir": "2026-12-28 = 5.04",
+      "min": 1.52,
+      "max": 5.31,
+      "korelasi_level": 0.522,
+      "korelasi_perubahan_harian": -0.25,
+      "n_hari_sama": 1244
+    },
+    {
+      "seri": "DFII10",
+      "label": "Yield riil TIPS 10 tahun (%)",
+      "awal": "2021-12-31 = -1.04",
+      "akhir": "2026-12-28 = 2.87",
+      "min": -1.04,
+      "max": 2.95,
+      "korelasi_level": 0.506,
+      "korelasi_perubahan_harian": -0.269,
+      "n_hari_sama": 1244
+    },
+    {
+      "seri": "DTWEXBGS",
+      "label": "Indeks dolar AS broad (Jan 2006=100)",
+      "awal": "2022-01-03 = 115.41",
+      "akhir": "2026-12-24 = 125.37",
+      "min": 114.18,
+      "max": 130.04,
+      "korelasi_level": -0.12,
+      "korelasi_perubahan_harian": -0.359,
+      "n_hari_sama": 1241
+    },
+    {
+      "seri": "DFF",
+      "label": "Fed funds effective rate (%)",
+      "awal": "2021-12-31 = 0.07",
+      "akhir": "2026-12-28 = 4.14",
+      "min": 0.07,
+      "max": 5.33,
+      "korelasi_level": 0.056,
+      "korelasi_perubahan_harian": -0.022,
+      "n_hari_sama": 1553
+    }
+  ]
+}

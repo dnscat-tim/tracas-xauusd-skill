@@ -1,0 +1,29 @@
+{
+  "source": "Dukascopy XAU/USD BID spot, widget API publik (freeserv.dukascopy.com)",
+  "note": "Data spot referensi, bukan harga broker; spread/eksekusi broker berbeda. Edukasi, BELUM TERBUKTI, bukan saran transaksi.",
+  "fetched_utc": "2026-12-30T03:42:32.609606+00:00",
+  "window": {
+    "start": "2021-12-31",
+    "end_exclusive": "2026-12-31"
+  },
+  "files": {
+    "xauusd_d1.csv": {
+      "rows": 1554,
+      "first": "2021-12-31 00:00:00+00:00",
+      "last": "2026-12-29 00:00:00+00:00",
+      "close_first": 1829.058,
+      "close_last": 3540.777,
+      "high_max": 5596.805,
+      "low_min": 1614.71
+    },
+    "xauusd_h1.csv": {
+      "rows": 29544,
+      "first": "2021-12-31 00:00:00+00:00",
+      "last": "2026-12-30 02:00:00+00:00",
+      "close_first": 1816.708,
+      "close_last": 3552.945,
+      "high_max": 5596.805,
+      "low_min": 1614.71
+    }
+  }
+}
