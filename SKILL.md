@@ -103,21 +103,21 @@ diketahui. Bila tidak ditemukan sesudah dicek, katakan apa adanya.
 7. Label EDUKASI · BELUM TERBUKTI, bukan perintah entry, jangan tiru lot
    siapa pun.
 
-## Gate backtest (tanpa kompromi)
+## Gate backtest (tanpa kompromi, satu rujukan)
 
-Strategi apa pun dari skill ini **BELUM TERBUKTI** sampai lolos semua:
+Gate dan aturan swarm hanya dirujuk dari satu sumber kebenaran:
+repo **tracas-swarm-xauusd**, berkas `docs/GATE.md` dan
+`swarm/aturan.py` (https://github.com/dnscat-tim/tracas-swarm-xauusd).
+Skill ini tidak menyalin angkanya sendiri agar tidak bergeser.
+Pemeriksa lokal `scripts/backtest_gate.py` adalah cermin persis
+rujukan itu dan diuji terhadapnya di `tests/test_gate.py`.
 
-- **(n OOS ≥ 231 DAN PF OOS ≥ 1,2) ATAU (n OOS ≥ 100 DAN PF OOS ≥ 1,30)**
-- **t-stat expectancy ≥ 2**
-- **expectancy > 0 pada biaya 2×** (spread + komisi + slippage realistis)
-- **tetap positif tanpa 10 trade terbaik**
-- parameter dikunci sebelum melihat out-of-sample; walk-forward
-  12 bulan latih → 3 bulan uji; Monte Carlo 1.000 reshuffle, laporkan
-  drawdown persentil-95.
-
-Gate ringkas "100 trade + PF 1,2 + t 2" tidak koheren matematis dan tidak
-dipakai. Pemeriksa siap pakai: `python3 scripts/backtest_gate.py trades.csv`
-(kolom `pnl_r`, opsional `pnl_r_biaya2x`, hanya trade OOS).
+Strategi apa pun dari skill ini **BELUM TERBUKTI** sampai lolos gate
+rujukan tersebut; auto trade Paper saja, Live terkunci. Parameter
+dikunci sebelum melihat out-of-sample; walk-forward 12 bulan latih
+→ 3 bulan uji; Monte Carlo 1.000 reshuffle, laporkan drawdown
+persentil-95. Keadaan terakhir 30 Des 2026: swarm gagal gate
+(OOS PF 1,105, t 1,43).
 
 Bukti independen yang harus diingat: pengujian ratusan varian strategi emas
 intraday (trend, breakout opening-range, mean-reversion RSI, SMC/OB/Fib)

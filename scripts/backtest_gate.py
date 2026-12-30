@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Gate validasi strategi XAUUSD TRACAS — pemeriksa, bukan mesin sinyal.
 
+Cermin persis satu rujukan: tracas-swarm-xauusd docs/GATE.md +
+swarm/aturan.py. Ubah angka hanya di rujukan itu, lalu samakan sini.
+
 Sebuah strategi hanya boleh disebut lolos bila SEMUA terpenuhi:
   (n OOS >= 231 DAN PF OOS >= 1,2) ATAU (n OOS >= 100 DAN PF OOS >= 1,30)
   DAN t-stat expectancy >= 2
